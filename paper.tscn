@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bv2pujgycdie4"]
+
+[node name="Paper" type="Area2D" unique_id=84027358]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1329710856]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=979108341]

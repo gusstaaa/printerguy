@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://mjrw6nt8srxd"]
+
+[ext_resource type="Script" uid="uid://bwd20h27lwxfm" path="res://background.gd" id="1_oabld"]
+
+[node name="Background" type="Node2D" unique_id=1282055398]
+script = ExtResource("1_oabld")
+
+[node name="Floors" type="Node2D" parent="." unique_id=10241299]

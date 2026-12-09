@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bbukgsmlaxnyc"]
+
+[node name="Obstacle" type="Area2D" unique_id=1751531354]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=75316483]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1388361888]

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dhyctbbhf0u51"]
+
+[ext_resource type="Script" uid="uid://cjcnlmts4o0te" path="res://paper_particle.gd" id="1_oy4ff"]
+
+[node name="PaperParticle" type="Node2D" unique_id=1110457592]
+script = ExtResource("1_oy4ff")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1831523194]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1463421039]
+position = Vector2(2, 3)
+polygon = PackedVector2Array(-5, -7, 4, -2, 3, 3, -8, -3)

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://clcuixoymvnxc"]
+
+[ext_resource type="Texture2D" uid="uid://ddf83ey1ama8w" path="res://icon.svg" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://cikx2t7u8b3a5" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://dhyctbbhf0u51" path="res://paper_particle.tscn" id="2_i3pqv"]
+[ext_resource type="Script" uid="uid://dlqhyet7tcomx" path="res://camera_2d.gd" id="4_hqtel"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1622682826]
+script = ExtResource("1_onrkg")
+paper_scene = ExtResource("2_i3pqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=429941582]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1231681179]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=747392801]
+
+[node name="LeftPrinter" type="Marker2D" parent="." unique_id=74615054]
+position = Vector2(-56, 61)
+
+[node name="RightPrinter" type="Marker2D" parent="." unique_id=1552248225]
+position = Vector2(58, 61)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=207139922]
+position_smoothing_enabled = true
+script = ExtResource("4_hqtel")

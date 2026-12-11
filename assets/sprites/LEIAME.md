@@ -20,7 +20,7 @@ As medidas exatas de cada peça estão em `sprites.json`. Os GIFs em `previews/`
 | `efeitos/` | rastro de papel, impacto da morte, fumaça do sem-papel, aviso "!" |
 | `efeitos/tinta/` | rastro do nitro: gotas e respingos (4 cores, sorteie uma), jato de tinta e linhas de velocidade |
 | `cenario/` | fachada (um andar, emenda na vertical sem costura), céu em pé e céu deitado |
-| `abertura/` | cenas da carta da diretoria (1 a 4) e o carimbo URGENTE |
+| `abertura/` | cenas da abertura (1 a 7) e o carimbo URGENTE |
 | `ui/` | logo |
 
 ## Animações
@@ -46,7 +46,10 @@ As medidas exatas de cada peça estão em `sprites.json`. Os GIFs em `previews/`
 2. `3_envelope` aparece; ao tocar, troca para `4_memorando`.
 3. O texto da carta entra por cima do memorando num `RichTextLabel`, com `Tween` em `visible_ratio` de 0 a 1 (efeito de máquina de escrever). Fonte sugerida: Courier Prime (gratuita, Google Fonts).
 4. `carimbo_urgente` bate no papel: `rotation_degrees = -14`, `modulate.a = 0.88`, `Tween` de `scale` 2.2 → 1.0 em 0,25 s.
-5. Botão: primeiro toque completa o texto, segundo toque ("Aceitar a missão") começa o jogo.
+5. Botão: primeiro toque completa o texto, segundo toque ("Aceitar a missão") segue para a virada.
+6. `5_olhar_impressoras`: ele olha para as impressoras e a fita. Segure uns 2 s, com um zoom lento (`Tween` de `scale` 1.0 → 1.05) para dar suspense.
+7. `6_ideia_fita`: a ideia. Um "ding" e um leve tremor da câmera vendem o momento da lâmpada.
+8. `7_decolagem`: ele sai pela janela. Um corte rápido (ou flash branco de 0,1 s) leva direto para a gameplay.
 
 Texto da carta:
 

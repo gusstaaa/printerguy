@@ -1,0 +1,278 @@
+{
+  "tela_de_referencia": {
+    "largura": 400,
+    "altura": 640,
+    "altura_do_andar": 320
+  },
+  "como_ler": "Cada tira tem os quadros lado a lado (hframes = quadros). 'no_jogo_w' é a largura de um quadro na tela de referência; escala = no_jogo_w / frame_w.",
+  "sprites": {
+    "personagem/idle.png": {
+      "quadros": 4,
+      "frame_w": 232,
+      "frame_h": 248,
+      "obs": "parado / menu",
+      "fps": 6,
+      "repete": true,
+      "ancora": {
+        "x": 116,
+        "y": 115
+      },
+      "no_jogo_w": 64,
+      "escala": 0.2759
+    },
+    "personagem/fly.png": {
+      "quadros": 6,
+      "frame_w": 232,
+      "frame_h": 248,
+      "obs": "voando; depois do 1º ciclo repita os quadros 3 a 5",
+      "fps": 12,
+      "repete": true,
+      "ancora": {
+        "x": 116,
+        "y": 115
+      },
+      "no_jogo_w": 64,
+      "escala": 0.2759
+    },
+    "personagem/fall.png": {
+      "quadros": 4,
+      "frame_w": 232,
+      "frame_h": 248,
+      "obs": "caindo; depois do 1º ciclo repita os quadros 1 a 3",
+      "fps": 10,
+      "repete": true,
+      "ancora": {
+        "x": 116,
+        "y": 115
+      },
+      "no_jogo_w": 64,
+      "escala": 0.2759
+    },
+    "personagem/no_paper.png": {
+      "quadros": 4,
+      "frame_w": 232,
+      "frame_h": 248,
+      "obs": "segurando voar sem papel",
+      "fps": 10,
+      "repete": true,
+      "ancora": {
+        "x": 116,
+        "y": 115
+      },
+      "no_jogo_w": 64,
+      "escala": 0.2759
+    },
+    "personagem/paper_jam.png": {
+      "quadros": 6,
+      "frame_w": 232,
+      "frame_h": 248,
+      "obs": "morte; para no último quadro",
+      "fps": 12,
+      "repete": false,
+      "ancora": {
+        "x": 116,
+        "y": 115
+      },
+      "no_jogo_w": 64,
+      "escala": 0.2759
+    },
+    "personagem/nitro.png": {
+      "quadros": 6,
+      "frame_w": 144,
+      "frame_h": 288,
+      "obs": "nitro; mesma escala do personagem normal",
+      "fps": 14,
+      "repete": true,
+      "ancora": {
+        "x": 72,
+        "y": 93
+      },
+      "no_jogo_w": 40,
+      "escala": 0.2778
+    },
+    "obstaculos/andaime.png": {
+      "quadros": 2,
+      "frame_w": 592,
+      "frame_h": 288,
+      "obs": "cordas desenhadas em código acima do sprite",
+      "fps": 3,
+      "repete": true,
+      "no_jogo_w": 140,
+      "escala": 0.2365
+    },
+    "obstaculos/pombo.png": {
+      "quadros": 4,
+      "frame_w": 248,
+      "frame_h": 184,
+      "obs": "olha para a direita; espelhe para voar à esquerda",
+      "fps": 10,
+      "repete": true,
+      "no_jogo_w": 56,
+      "escala": 0.2258
+    },
+    "obstaculos/copiadora.png": {
+      "quadros": 2,
+      "frame_w": 392,
+      "frame_h": 272,
+      "obs": "caindo",
+      "fps": 8,
+      "repete": true,
+      "no_jogo_w": 72,
+      "escala": 0.1837
+    },
+    "obstaculos/cafe.png": {
+      "quadros": 2,
+      "frame_w": 312,
+      "frame_h": 256,
+      "obs": "caindo",
+      "fps": 8,
+      "repete": true,
+      "no_jogo_w": 52,
+      "escala": 0.1667
+    },
+    "itens/resma.png": {
+      "quadros": 1,
+      "frame_w": 104,
+      "frame_h": 80,
+      "obs": "recarrega 40% do papel",
+      "no_jogo_w": 44,
+      "escala": 0.4231
+    },
+    "itens/cartucho.png": {
+      "quadros": 4,
+      "frame_w": 520,
+      "frame_h": 528,
+      "obs": "power-up do nitro",
+      "fps": 8,
+      "repete": true,
+      "no_jogo_w": 44,
+      "escala": 0.0846
+    },
+    "efeitos/papel.png": {
+      "quadros": 3,
+      "frame_w": 72,
+      "frame_h": 64,
+      "obs": "rastro de papel; 3 variações, sorteie uma por partícula",
+      "no_jogo_w": 20,
+      "escala": 0.2778
+    },
+    "efeitos/impacto.png": {
+      "quadros": 3,
+      "frame_w": 96,
+      "frame_h": 80,
+      "obs": "na morte",
+      "fps": 12,
+      "repete": false,
+      "no_jogo_w": 40,
+      "escala": 0.4167
+    },
+    "efeitos/fumaca.png": {
+      "quadros": 3,
+      "frame_w": 96,
+      "frame_h": 88,
+      "obs": "sem papel",
+      "fps": 12,
+      "repete": false,
+      "no_jogo_w": 28,
+      "escala": 0.2917
+    },
+    "efeitos/aviso.png": {
+      "quadros": 1,
+      "frame_w": 80,
+      "frame_h": 80,
+      "obs": "aviso de objeto caindo",
+      "no_jogo_w": 36,
+      "escala": 0.45
+    },
+    "efeitos/tinta/gotas.png": {
+      "quadros": 4,
+      "frame_w": 152,
+      "frame_h": 184,
+      "obs": "rastro do nitro; C, M, Y, K, sorteie",
+      "no_jogo_w": 14,
+      "escala": 0.0921
+    },
+    "efeitos/tinta/respingos.png": {
+      "quadros": 4,
+      "frame_w": 248,
+      "frame_h": 232,
+      "obs": "rastro do nitro; C, M, Y, K, sorteie",
+      "no_jogo_w": 24,
+      "escala": 0.0968
+    },
+    "efeitos/tinta/jato.png": {
+      "quadros": 3,
+      "frame_w": 256,
+      "frame_h": 392,
+      "obs": "jato de tinta embaixo das impressoras",
+      "fps": 12,
+      "repete": true,
+      "no_jogo_w": 40,
+      "escala": 0.1562
+    },
+    "efeitos/tinta/linhas_velocidade.png": {
+      "quadros": 2,
+      "frame_w": 280,
+      "frame_h": 512,
+      "obs": "linhas de velocidade do nitro",
+      "fps": 12,
+      "repete": true,
+      "no_jogo_w": 60,
+      "escala": 0.2143
+    },
+    "cenario/fachada.png": {
+      "quadros": 1,
+      "frame_w": 1074,
+      "frame_h": 1030,
+      "obs": "um andar (altura 320); repete na vertical sem costura",
+      "no_jogo_w": 334,
+      "escala": 0.311
+    },
+    "ui/logo.png": {
+      "quadros": 1,
+      "frame_w": 1891,
+      "frame_h": 769,
+      "obs": "menu",
+      "no_jogo_w": 300,
+      "escala": 0.1586
+    },
+    "abertura/carimbo_urgente.png": {
+      "quadros": 1,
+      "frame_w": 520,
+      "frame_h": 200,
+      "obs": "girar -14°, opacidade 0.88, batida de escala 2.2 → 1"
+    }
+  },
+  "imagens": {
+    "cenario/ceu_vertical.png": {
+      "w": 992,
+      "h": 1586,
+      "obs": "céu em pé, do azul (topo) ao pêssego (base); NÃO emenda na vertical"
+    },
+    "cenario/ceu_horizontal.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "mesmo céu em 16:9"
+    },
+    "abertura/1_sala_vazia.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "sala de impressão vazia (fundo para animar o personagem por cima)"
+    },
+    "abertura/2_sala_panico.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "Printer Guy lendo a carta em pânico"
+    },
+    "abertura/3_envelope.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "close do envelope lacrado"
+    },
+    "abertura/4_memorando.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "close do memorando em branco; o texto entra por cima na Godot"
+    }
+  }
+}

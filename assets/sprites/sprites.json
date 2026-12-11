@@ -230,11 +230,11 @@
     },
     "ui/logo.png": {
       "quadros": 1,
-      "frame_w": 1891,
-      "frame_h": 769,
+      "frame_w": 1736,
+      "frame_h": 710,
       "obs": "menu",
       "no_jogo_w": 300,
-      "escala": 0.1586
+      "escala": 0.1728
     },
     "abertura/carimbo_urgente.png": {
       "quadros": 1,
@@ -273,6 +273,21 @@
       "w": 1672,
       "h": 941,
       "obs": "close do memorando em branco; o texto entra por cima na Godot"
+    },
+    "abertura/5_olhar_impressoras.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "ele termina de ler e olha para as duas impressoras e a fita"
+    },
+    "abertura/6_ideia_fita.png": {
+      "w": 1672,
+      "h": 941,
+      "obs": "a lâmpada acende e ele prende as impressoras nos pés com fita"
+    },
+    "abertura/7_decolagem.png": {
+      "w": 1671,
+      "h": 941,
+      "obs": "ele sai pela janela voando; daqui corta para a gameplay"
     }
   }
 }
